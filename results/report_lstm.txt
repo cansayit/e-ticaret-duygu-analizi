@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+     Olumsuz       0.45      0.67      0.54       474
+        Nötr       0.28      0.36      0.31       565
+      Olumlu       0.95      0.84      0.89      3488
+
+    accuracy                           0.76      4527
+   macro avg       0.56      0.62      0.58      4527
+weighted avg       0.81      0.76      0.78      4527

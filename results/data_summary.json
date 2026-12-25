@@ -1,0 +1,19 @@
+{
+  "raw_rows": 23486,
+  "missing_review": 845,
+  "valid_rows_before_dedup": 22641,
+  "conflicting_rows_removed": 0,
+  "duplicates_removed": 7,
+  "clean_rows": 22634,
+  "class_counts": {
+    "Olumsuz": 2369,
+    "Nötr": 2823,
+    "Olumlu": 17442
+  },
+  "split": {
+    "train": 15843,
+    "validation": 2264,
+    "test": 4527
+  },
+  "seed": 42
+}
