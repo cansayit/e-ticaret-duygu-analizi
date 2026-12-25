@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.csv
+!data/reviews.csv
+models/*
+!models/.gitkeep
+
+.env
+*.zip
